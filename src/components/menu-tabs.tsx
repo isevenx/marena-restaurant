@@ -5,11 +5,12 @@ import gsap from 'gsap';
 import { useRef, useState, type KeyboardEvent } from 'react';
 
 import * as MenuSectionClient from '@/schemas/MenuSection.client';
+import type { MenuSection, SerializedMenuSection } from '@/schemas/MenuSection.client';
 
-type Props = { sections: Parameters<typeof MenuSectionClient.hydrate>[0] };
+type Props = { sections: SerializedMenuSection<MenuSection[]> };
 
 export function MenuTabs({ sections: serialized }: Props) {
-  const sections = MenuSectionClient.hydrate(serialized);
+  const sections = MenuSectionClient.hydrate<MenuSection[]>(serialized);
   const { t } = useLabels();
   const [active, setActive] = useState(0);
   const list = useRef<HTMLDivElement>(null);
