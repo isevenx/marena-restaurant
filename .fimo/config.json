@@ -1,0 +1,21 @@
+{
+  "runtime": {
+    "framework": "nextjs"
+  },
+  "i18n": {
+    "defaultLocale": "en",
+    "locales": [
+      "en"
+    ]
+  },
+  "routes": {
+    "home": {
+      "label": "Home",
+      "path": "/"
+    }
+  },
+  "version": "4",
+  "seo": {
+    "siteName": "linear-jade-opossum-a128baa29b"
+  }
+}
