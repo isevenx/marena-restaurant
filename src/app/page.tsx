@@ -303,7 +303,7 @@ export default async function HomeRoute() {
             <div className="mx-auto flex max-w-[1400px] flex-col gap-3 px-5 py-6 text-xs opacity-60 md:flex-row md:justify-between md:px-10">
               <Text value={settings.footerNote} as="p" className="m-0" />
               <a href="#top" className="link-u inline-flex items-center gap-1 self-start">
-                <Text value={t('footer.backToTop')} as="span" /> <span aria-hidden>&nearr;</span>
+                <Text value={t('footer.backToTop')} as="span" /> <span aria-hidden>↗</span>
               </a>
             </div>
           </footer>
