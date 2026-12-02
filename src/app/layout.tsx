@@ -1,5 +1,5 @@
 import { Analytics } from 'fimo-analytics/next';
-import { FimoProvider } from 'fimo-next';
+import { FimoProvider, getLabels } from 'fimo-next';
 import { toNextMetadata, toNextViewport } from 'fimo-next/seo';
 import { buildSiteSchemas, serializeJsonLd } from 'fimo/seo';
 import { getFimoSeo } from 'fimo/seo/server';
