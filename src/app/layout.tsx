@@ -12,7 +12,9 @@ import './globals.css';
 export const generateMetadata = () => toNextMetadata(getFimoSeo());
 export const generateViewport = () => toNextViewport(getFimoSeo());
 
-export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
+export default async function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
+  // Client components (header, menu tabs, booking form) read labels from this snapshot.
+  const labels = await getLabels({ locale: defaultLocale });
   return (
     <html lang={defaultLocale}>
       <body>
