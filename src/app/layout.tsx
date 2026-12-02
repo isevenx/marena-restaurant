@@ -25,7 +25,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
             dangerouslySetInnerHTML={{ __html: serializeJsonLd(schema) }}
           />
         ))}
-        <FimoProvider labels={labels} locale={defaultLocale}>
+        <FimoProvider labels={labels.snapshot} locale={defaultLocale}>
           {children}
         </FimoProvider>
         <Analytics />
