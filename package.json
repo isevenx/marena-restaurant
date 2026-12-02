@@ -16,6 +16,7 @@
     "fimo-analytics": "2.19.0",
     "fimo-next": "2.19.0",
     "fimo-react": "2.19.0",
+    "gsap": "^3.15.1",
     "next": "16.4.6",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
