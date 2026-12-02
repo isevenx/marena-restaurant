@@ -4,8 +4,9 @@ import { Text, useLabels } from 'fimo-next/client';
 import { useState, type FormEvent } from 'react';
 
 import * as HomePageClient from '@/schemas/HomePage.client';
+import type { HomePage, SerializedHomePage } from '@/schemas/HomePage.client';
 
-type Props = { home: Parameters<typeof HomePageClient.hydrate>[0] };
+type Props = { home: SerializedHomePage<HomePage> };
 
 const PARTY_SIZES = [1, 2, 3, 4, 5, 6];
 
