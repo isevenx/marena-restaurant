@@ -1,0 +1,43 @@
+{
+  "description": "Tabs of tonight's menu, in the order set by Position.",
+  "fields": {
+    "blurb": {
+      "description": "One short italic line that sets the mood for this section.",
+      "type": "text"
+    },
+    "dishes": {
+      "schema": {
+        "fields": {
+          "name": {
+            "required": true,
+            "type": "string"
+          },
+          "note": {
+            "description": "Key ingredients, lowercase, comma separated.",
+            "type": "string"
+          },
+          "price": {
+            "description": "Price in USD, number only.",
+            "type": "string"
+          }
+        }
+      },
+      "type": "blocks"
+    },
+    "image": {
+      "description": "Photo shown beside the dish list when this tab is open. Square or portrait.",
+      "type": "media"
+    },
+    "label": {
+      "description": "Tab name, two or three words.",
+      "required": true,
+      "type": "string"
+    },
+    "position": {
+      "description": "Order of the tab, lowest first.",
+      "type": "number"
+    }
+  },
+  "name": "Menu sections",
+  "uid": "MenuSection"
+}
