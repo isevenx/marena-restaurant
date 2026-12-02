@@ -16,6 +16,11 @@
   },
   "version": "4",
   "seo": {
-    "siteName": "fimo-demo--restaurant"
+    "title": "MARENA | Coastal Dining, La Jolla (Demo)",
+    "description": "MARENA is a fictional coastal dining room in La Jolla, San Diego: seasonal California cooking, wood fire, and long evenings by the Pacific. A design demo.",
+    "siteName": "MARENA",
+    "image": "https://linear-jade-opossum-a128baa29b.fimo.site/uploads/2026/12/02/nZ4hZPjs-Dining%20room%20at%20golden%20hour.jpg",
+    "locale": "en_US",
+    "themeColor": "#1A3A44"
   }
 }
