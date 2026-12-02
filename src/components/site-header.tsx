@@ -4,11 +4,12 @@ import { Text, useLabels } from 'fimo-next/client';
 import { useEffect, useState } from 'react';
 
 import * as SiteSettingsClient from '@/schemas/SiteSettings.client';
+import type { SerializedSiteSettings, SiteSettings } from '@/schemas/SiteSettings.client';
 
-type Props = { settings: Parameters<typeof SiteSettingsClient.hydrate>[0] };
+type Props = { settings: SerializedSiteSettings<SiteSettings> };
 
 export function SiteHeader({ settings: serialized }: Props) {
-  const settings = SiteSettingsClient.hydrate(serialized);
+  const settings = SiteSettingsClient.hydrate<SiteSettings>(serialized);
   const { t } = useLabels();
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
