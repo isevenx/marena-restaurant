@@ -1,0 +1,40 @@
+{
+  "description": "Restaurant details shared by the header, mobile menu, visit section and footer.",
+  "fields": {
+    "address": {
+      "description": "Street address, one line per row.",
+      "type": "text"
+    },
+    "brandName": {
+      "description": "The restaurant's wordmark, set in capitals.",
+      "required": true,
+      "type": "string"
+    },
+    "demoBadge": {
+      "description": "Floating badge that marks the site as a demo. Leave empty to hide it.",
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "footerNote": {
+      "description": "Small print at the very bottom of the page.",
+      "type": "text"
+    },
+    "hours": {
+      "description": "Opening hours, one line per row.",
+      "type": "text"
+    },
+    "locationLine": {
+      "description": "Short location shown in the mobile menu, e.g. street and neighborhood.",
+      "type": "string"
+    },
+    "social": {
+      "description": "Social handle shown under Follow.",
+      "type": "string"
+    }
+  },
+  "isSingleton": true,
+  "name": "Site settings",
+  "uid": "SiteSettings"
+}

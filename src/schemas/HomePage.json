@@ -1,0 +1,189 @@
+{
+  "description": "Every section of the one-page MARENA site, top to bottom.",
+  "fields": {
+    "eveningEyebrow": {
+      "type": "string"
+    },
+    "eveningHeading": {
+      "description": "Heading lines before the italic accent line. One line per row.",
+      "type": "text"
+    },
+    "eveningHeadingAccent": {
+      "description": "Last heading line, set in italic gold.",
+      "type": "string"
+    },
+    "eveningIntro": {
+      "type": "text"
+    },
+    "heroEyebrow": {
+      "description": "Small caps line above the wordmark.",
+      "type": "string"
+    },
+    "heroImage": {
+      "description": "Full-screen hero photo. Keep the bottom third darker so the wordmark reads.",
+      "type": "media"
+    },
+    "heroTagline": {
+      "description": "One italic sentence under the wordmark.",
+      "type": "text"
+    },
+    "kitchenEyebrow": {
+      "type": "string"
+    },
+    "kitchenFeatures": {
+      "schema": {
+        "fields": {
+          "body": {
+            "type": "text"
+          },
+          "title": {
+            "required": true,
+            "type": "string"
+          }
+        }
+      },
+      "type": "blocks"
+    },
+    "kitchenHeading": {
+      "description": "Heading lines before the italic accent line. One line per row.",
+      "type": "text"
+    },
+    "kitchenHeadingAccent": {
+      "type": "string"
+    },
+    "kitchenImage": {
+      "type": "media"
+    },
+    "kitchenQuote": {
+      "type": "text"
+    },
+    "kitchenQuoteBy": {
+      "type": "string"
+    },
+    "manifesto": {
+      "description": "The big statement that lights up word by word as you scroll. Two to four sentences.",
+      "type": "text"
+    },
+    "menuEyebrow": {
+      "type": "string"
+    },
+    "menuHeading": {
+      "type": "string"
+    },
+    "menuHeadingAccent": {
+      "description": "Second heading line, set in italic terracotta.",
+      "type": "string"
+    },
+    "menuNote": {
+      "type": "text"
+    },
+    "moments": {
+      "description": "Cards of the evening timeline, scrolled sideways on desktop.",
+      "schema": {
+        "fields": {
+          "body": {
+            "type": "text"
+          },
+          "image": {
+            "type": "media"
+          },
+          "time": {
+            "required": true,
+            "type": "string"
+          },
+          "title": {
+            "required": true,
+            "type": "string"
+          }
+        }
+      },
+      "type": "blocks"
+    },
+    "pressQuotes": {
+      "description": "Quotes that scroll across the press ribbon.",
+      "schema": {
+        "fields": {
+          "quote": {
+            "required": true,
+            "type": "text"
+          },
+          "source": {
+            "type": "string"
+          }
+        }
+      },
+      "type": "blocks"
+    },
+    "reserveEyebrow": {
+      "type": "string"
+    },
+    "reserveHeading": {
+      "description": "One line per row.",
+      "type": "text"
+    },
+    "reserveIntro": {
+      "type": "text"
+    },
+    "reserveNotice": {
+      "type": "text"
+    },
+    "reserveNoticeTitle": {
+      "type": "string"
+    },
+    "reserveTimes": {
+      "description": "Seating times offered in the booking form.",
+      "schema": {
+        "fields": {
+          "time": {
+            "required": true,
+            "type": "string"
+          }
+        }
+      },
+      "type": "blocks"
+    },
+    "roomEyebrow": {
+      "type": "string"
+    },
+    "roomImage": {
+      "type": "media"
+    },
+    "roomNote": {
+      "type": "text"
+    },
+    "seatingOptions": {
+      "schema": {
+        "fields": {
+          "name": {
+            "required": true,
+            "type": "string"
+          }
+        }
+      },
+      "type": "blocks"
+    },
+    "stats": {
+      "description": "Four short figures about the restaurant.",
+      "schema": {
+        "fields": {
+          "label": {
+            "required": true,
+            "type": "string"
+          },
+          "value": {
+            "required": true,
+            "type": "string"
+          }
+        }
+      },
+      "type": "blocks"
+    },
+    "visitHeading": {
+      "description": "One line per row.",
+      "type": "text"
+    }
+  },
+  "isSingleton": true,
+  "name": "Home page",
+  "uid": "HomePage"
+}

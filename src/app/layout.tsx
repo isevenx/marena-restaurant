@@ -1,5 +1,5 @@
 import { Analytics } from 'fimo-analytics/next';
-import { FimoProvider } from 'fimo-next';
+import { FimoProvider, getLabels } from 'fimo-next';
 import { toNextMetadata, toNextViewport } from 'fimo-next/seo';
 import { buildSiteSchemas, serializeJsonLd } from 'fimo/seo';
 import { getFimoSeo } from 'fimo/seo/server';
@@ -12,7 +12,9 @@ import './globals.css';
 export const generateMetadata = () => toNextMetadata(getFimoSeo());
 export const generateViewport = () => toNextViewport(getFimoSeo());
 
-export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
+export default async function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
+  // Client components (header, menu tabs, booking form) read labels from this snapshot.
+  const labels = await getLabels({ locale: defaultLocale });
   return (
     <html lang={defaultLocale}>
       <body>
@@ -23,7 +25,9 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
             dangerouslySetInnerHTML={{ __html: serializeJsonLd(schema) }}
           />
         ))}
-        <FimoProvider locale={defaultLocale}>{children}</FimoProvider>
+        <FimoProvider labels={labels.snapshot} locale={defaultLocale}>
+          {children}
+        </FimoProvider>
         <Analytics />
       </body>
     </html>
