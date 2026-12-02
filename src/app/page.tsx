@@ -70,7 +70,7 @@ export default async function HomeRoute() {
                 data-hero-fade=""
                 className="display max-w-md text-xl italic font-light md:text-2xl"
               />
-              <div data-hero-fade className="flex gap-3">
+              <div data-hero-fade className="flex shrink-0 gap-3 whitespace-nowrap">
                 <a
                   href="#reserve"
                   className="group inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3.5 text-sm font-medium text-primary-foreground transition-transform hover:scale-[1.04]"
