@@ -15,7 +15,7 @@ const PARTY_SIZES = [1, 2, 3, 4, 5, 6];
  * MARENA is fictional and the form says so on the page.
  */
 export function Reservation({ home: serialized }: Props) {
-  const home = HomePageClient.hydrate(serialized);
+  const home = HomePageClient.hydrate<HomePage>(serialized);
   const { t } = useLabels();
   const times = home.reserveTimes.map((item) => String(item.time));
   const seats = home.seatingOptions.map((item) => String(item.name));
